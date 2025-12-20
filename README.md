@@ -16,10 +16,10 @@ The Tableau dashboards created for this engagement were designed to surface unus
 ## Tableau Visualizations
 
 - **2017 Revenue Manipulation Story:**  
-  https://public.tableau.com/shared/2D7Q2H6Z9
+  https://public.tableau.com/views/2017AuditCheck/RevenueManipulation2017Story?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 - **2023 Revenue Analysis Story**  
-  https://public.tableau.com/shared/ZR8JQR6RY
+  https://public.tableau.com/views/2023AuditCheck/RevenueManipulationAuditNewPolicies2023Story?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ---
 ## Data Preparation & Tools
